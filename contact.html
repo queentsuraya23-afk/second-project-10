@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.html">
+    <link rel="stylesheet" href="tutors.html">
+    <link rel="stylesheet" href="contact.html">
+    <style>
+        .section{
+            box-sizing: border;
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            line-height: 1.6;
+            color: #333;
+            height: 100%;
+        }
+        html{
+            height: 100%;
+            scroll-behavior: smooth;
+        }
+        *{
+            box-sizing: border-box;
+        }
+
+         /*navigation*/
+        .navbar{
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+         .nav-container{
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        .logo{
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: white;
+        }
+        .nav-menu{
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 2rem;
+        }
+        .nav-link{
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+        }
+        .nav-link:hover{
+            color: #f0f0f0;
+            background: rgba(255, 255, 255, 0.1);
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+        }
+
+        /* mobile navigation using css only */
+        .mobile-menu-toggle{
+            display: none;
+            color: #667eea;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+        .mobile-menu-checkbox{
+            display: none;
+        }
+
+           /* section*/
+        .section{
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section h2{
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #333;
+            position: relative;
+        }
+        .section h2::after{
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2
+             100%);
+             border-radius: 2px;
+        }
+
+        /* bouncing text animation */
+          body {
+            background: #b7a3e3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        span {
+            font-size: 100px;
+            color: #fff;
+            font-family: 'Arial';
+            text-transform: uppercase;
+            display: inline-block;
+            transform: rotateY(0deg);
+            transition: 0.5s;
+            animation: bounce 0.4s ease infinite alternate;
+            position: relative; /* Added this to allow 'top' property */
+        }
+        h1 span:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+        h1 span:nth-child(4) {
+            animation-delay: 0.4s;
+        }
+        h1 span:nth-child(5) {
+            animation-delay: 0.6s;
+        }
+        h1 span:nth-child(6) {
+            animation-delay: 0.8s;
+        }
+        
+        @keyframes bounce {
+          100% {
+            top: -20px; 
+            text-shadow: 0 1px 0 #ccc,
+                             0 2px 0 #ccc,
+                             0 3px 0 #ccc,
+                             0 4px 0 #ccc,
+                             0 5px 0 #ccc,
+                             0 6px 0 #ccc,
+                             0 7px 0 #ccc,
+                             0 8px 0 #ccc;
+          }
+        }
+
+         /* footer*/
+        .footer{
+            background: #412b6b;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+     <!--navigation-->
+    <nav class="navbar">
+        <input type="checkbox" id="mobile-menu" class="mobile-menu-checkbox">
+        <div class="nav-container">
+            <div class="logo" id="company-name">
+                <img src="codenova logo.png" width="85px" height="50%">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="home.html" class="nav-link">Home</a></li>
+                <li><a href="tutors.html" class="nav-link">Tutors</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+     <h1>
+        <span>H</span>
+        <span>E</span>
+        <span>L</span>
+        <span>L</span>
+        <span>O</span>
+        <span>!</span>
+        <span>!</span>
+    </h1>
+
+  <!-- Info Kontak -->
+        <div class="contact-info">
+            <h2 id="about-title">Contact</h2>
+          <h3>Contact Us Via:</h3>
+          <p>📧 Email: <strong>support@codenova.id</strong></p>
+          <p>📱 WhatsApp: <strong>+62 812-3456-7890</strong></p>
+          <p>📍 Alamat: Jl. Menuju surga No. 88, Jakarta</p>
+
+          <div class="socials">
+            <p>Follow Us:</p>
+            <a href="#">🌐 Website</a> |
+            <a href="#">📸 Instagram</a> |
+            <a href="#">🎥 YouTube</a>
+          </div>
+        </div>
+      </div>    
+    </section>
+
+   <!--footer-->
+    <footer class="footer">
+        <p>&copy; 2025 <span id="footer-company-name">CodeNova</span> semua hak dilindungi</p>
+        <p>dibuat untuk memberikan solusi teknologi terbaik</p>
+    </footer>
+    </div>
+
+

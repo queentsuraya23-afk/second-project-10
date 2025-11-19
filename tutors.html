@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.html">
+    <link rel="stylesheet" href="tutors.html">
+    <link rel="stylesheet" href="contact.html">
+    <style>
+         body{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            line-height: 1.6;
+            color: #333;
+            height: 100%;
+        }
+        html{
+            height: 100%;
+            scroll-behavior: smooth;
+        }
+        *{
+            box-sizing: border-box;
+        }
+
+        /*navigation*/
+        .navbar{
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+         .nav-container{
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        .logo{
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: white;
+        }
+        .nav-menu{
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 2rem;
+        }
+        .nav-link{
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+        }
+        .nav-link:hover{
+            color: #f0f0f0;
+            background: rgba(255, 255, 255, 0.1);
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+        }
+
+        /* mobile navigation using css only */
+        .mobile-menu-toggle{
+            display: none;
+            color: #667eea;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+        .mobile-menu-checkbox{
+            display: none;
+        }
+        /* hero sesction*/
+        .hero{
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 8rem 2rem 4rem;
+            margin-top: 70px;
+        }
+        .hero h1{
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            animation: fadeInUp 1s ease-out;
+        }
+        .hero p{
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease-out 0.3s both; 
+        }
+        .cta-button{
+            background: gold;
+            color: gray;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3 ease;
+            text-decoration: none;
+            display: inline-block;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+        .cta-button:hover{
+            background: goldenrod;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+        /* section*/
+        .section{
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section h2{
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #333;
+            position: relative;
+        }
+        .section h2::after{
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2
+             100%);
+             border-radius: 2px;
+        }
+
+        /* 💫 Cards */
+        .card {
+          background: #f8fafc;
+          border-radius: var(--radius);
+          box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+          overflow: hidden;
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+          transform: translateY(-6px) scale(1.02);
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        .card img {
+          width: 100%;
+          height: 200px;
+          object-fit: cover;
+        }
+        .card .info {
+          padding: 1rem;
+        } 
+        .card .info h3 {
+          margin: 0 0 0.5rem 0;
+          color: var(--primary);
+        }  
+        
+        /* footer*/
+        .footer{
+            background: #412b6b;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+        }
+    </style>
+
+        <!--navigation-->
+    <nav class="navbar">
+        <input type="checkbox" id="mobile-menu" class="mobile-menu-checkbox">
+        <div class="nav-container">
+            <div class="logo" id="company-name">
+                <img src="codenova logo.png" width="85px" height="50%">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="home.html" class="nav-link">Home</a></li>
+                <li><a href="tutors.html" class="nav-link">Tutors</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!--body-->
+    <section class="section" id="tutors">
+        <h2 id="about-title" style="color: var(--primary); text-align:center; margin: 2rem 0;">🌟 Tim Tutor CodeNova</h2>
+        <p style="text-align:center; color: var(--muted); margin-bottom:2rem;">
+        Kenalan dengan para tutor keren yang siap membimbing kamu belajar IT dengan cara seru!
+        </p>
+
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:1.5rem;">
+        <div class="card">
+          <div class="info">
+            <h3>Raka Pratama</h3>
+            <p>Web Developer</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="info">
+            <h3>Dewi Lestari</h3>
+            <p>Data Scientist</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="info">
+            <h3>Andi Wijaya</h3>
+            <p>Mobile App Developer</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="info">
+            <h3>Melisa putri</h3>
+            <p>Cybersecurity</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+      <footer class="footer">
+      <p>&copy;  2025 <span id="footer-company-name">CodeNova</span> semua hak dilindungi</p>
+      <p>dibuat untuk memberikan solusi teknologi terbaik</p>
+      </footer>
+
+
+
+
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutor | CodeNova</title>
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+     Header
+    <header>
+      <div class="logo">CodeNova</div>
+      <button class="menu-btn" id="menu-btn">☰</button>
+      <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="tutor.html" class="active">Tutor</a>
+        <a href="program.html">Program</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </header>
+
+    Section Tutor 
+    <section class="section" id="tutors">
+      <h2 class="fade-in">Temui Tutor Hebat Kami 💡</h2>
+      <p class="fade-in" style="margin-top:-10px;">Belajar langsung dari para ahli yang seru dan inspiratif!</p>
+
+      <div class="card-grid fade-in">
+        <div class="card tutor-card pastel-blue">
+          <img src="img/tutor1.jpg" alt="Raka Pratama">
+          <h3>Raka Pratama</h3>
+          <p>Frontend Developer</p>
+          <span>Mengajarkan cara membuat tampilan web modern dan interaktif dengan HTML, CSS, dan JavaScript.</span>
+        </div>
+
+        <div class="card tutor-card pastel-yellow">
+          <img src="img/tutor2.jpg" alt="Dewi Lestari">
+          <h3>Dewi Lestari</h3>
+          <p>Data Scientist</p>
+          <span>Membimbing siswa memahami data, statistik, dan machine learning dengan cara menyenangkan.</span>
+        </div>
+
+        <div class="card tutor-card pastel-mint">
+          <img src="img/tutor3.jpg" alt="Andi Wijaya">
+          <h3>Andi Wijaya</h3>
+          <p>Backend Engineer</p>
+          <span>Membangun sistem server yang kuat dan efisien untuk mendukung aplikasi CodeNova.</span>
+        </div>
+
+        <div class="card tutor-card pastel-white">
+          <img src="img/tutor4.jpg" alt="Melisa Putri">
+          <h3>Melisa Putri</h3>
+          <p>UI/UX Designer</p>
+          <span>Menjadikan desain CodeNova lebih menarik dan ramah pengguna dengan sentuhan kreatifnya.</span>
+        </div>
+      </div>
+    </section>
+
+    Footer
+    <footer>
+      <p>© 2025 CodeNova — Belajar, Berkreasi, Bersinar ✨</p>
+    </footer>
+  </div>
+
+   Script 
+  <script>
+    // Responsive menu
+    const menuBtn = document.getElementById('menu-btn');
+    const navMenu = document.getElementById('nav-menu');
+    menuBtn.addEventListener('click', () => navMenu.classList.toggle('show'));
+
+    // Fade-in animation
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>-->
+
+
+
